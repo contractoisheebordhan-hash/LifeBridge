@@ -809,7 +809,7 @@ section {
 
 .gethelp-page {
     min-height: 100vh;
-    background-image: url("get help.png");
+    background-image: url("help.png");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
